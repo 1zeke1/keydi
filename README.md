@@ -1,4 +1,8 @@
-# KeyDi
+<p align="center">
+  <img src="keydi.png" alt="KeyDi" width="64" height="64">
+</p>
+
+<h1 align="center">KeyDi</h1>
 
 A minimal, standalone Windows utility written in **Rust** that disables your keyboard system-wide with a single click—while keeping your mouse active so you can re-enable it anytime.
 
