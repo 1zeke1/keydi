@@ -93,4 +93,4 @@ cargo run
 
 ## License
 
-This project is open source. *(Add your preferred license file, e.g. MIT, to the repository.)*
+This project is licensed under the [MIT License](LICENSE).
